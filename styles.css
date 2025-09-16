@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    transition: all 0.3s ease;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+}
+
+section {
+    padding: 2rem;
+    margin: 1rem 0;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+pre {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem;
+    border-radius: 5px;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+iframe {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+footer p {
+    font-size: 1rem;
+}
+
+/* Botão de acessibilidade */
+#acessibilidade-btn {
+    margin-top: 10px;
+    padding: 10px 15px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #ffcc00;
+    color: #000;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#acessibilidade-btn:hover {
+    background-color: #e6b800;
+}
+
+/* ====== MODO ACESSIBILIDADE ====== */
+.acessibilidade {
+    background-color: #000 !important;
+    color: #fff !important;
+    font-size: 1.3em;
+}
+
+.acessibilidade header,
+.acessibilidade footer {
+    background-color: #000 !important;
+    color: #fff !important;
+}
+
+.acessibilidade nav ul li a {
+    color: #ffcc00 !important;
+}
+
+.acessibilidade pre {
+    background-color: #111 !important;
+    color: #0f0 !important;
+}
